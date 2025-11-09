@@ -4,5 +4,14 @@ version = "0.1.0"
 description = "Add your description here"
 requires-python = ">=3.11"
 dependencies = [
+    "faker>=37.12.0",
+    "google-auth>=2.43.0",
+    "google-auth-httplib2>=0.2.1",
+    "google-auth-oauthlib>=1.2.2",
+    "gspread>=6.2.1",
+    "openpyxl>=3.1.5",
+    "pandas>=2.3.3",
+    "plotly>=6.4.0",
+    "python-dotenv>=1.2.1",
     "streamlit>=1.51.0",
 ]
